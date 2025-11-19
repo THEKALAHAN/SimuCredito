@@ -1,0 +1,65 @@
+.simu h1{
+    bottom: 40px;
+    color: #347571;
+}
+
+.simu {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.simu .form-container {
+    display: flex;
+    flex-direction: row;
+    gap: 15px;
+}
+
+.simu .input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.simu .input-group label {
+    font-weight: bold;
+    color: #347571;
+    font-size: large;
+}
+
+.simu .input-group label span {
+    font-size: small;
+    color: #347571e8;
+}
+
+.simu .input-group .inputOne {
+    padding: 8px;
+    border: 2px solid #347571;
+    border-radius: 5px;
+    font-size: medium;
+    width: 200px;
+}
+
+.simu .input-group input:focus {
+    outline: none;
+    border-color: #24504d;
+    box-shadow: 0 0 5px #24504d;
+}
+
+.simu .spanWarning {
+    font-size: small;
+    color: red;
+}
+
+.btn-simular {
+    background-color: #347571;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    font-size: medium;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}

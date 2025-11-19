@@ -1,0 +1,49 @@
+nav{
+    overflow: hidden;
+    /* background-color: #ffffffc8; */
+    /* background-color: aqua; */
+    /* padding: 10px 10px; */
+    /* position: fixed; */
+    gap: 100px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+nav ul {
+    /* Quita el estilo de lista */
+    list-style-type: none; 
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 30px;
+}
+
+nav ul li {
+    /* font-family: 'Courier New', Courier, monospace; */
+    font-size: xx-large;
+    text-decoration: none;
+    transition: 1s;
+    border-radius: 10px;
+    padding: 5px;
+}
+
+nav ul li:hover {
+    background-color: white;
+    /* transform: scale(1.1); */
+}
+
+.navButton {
+    text-decoration: none;
+    color: #24504d;
+    font-weight:lighter;
+    font-weight: bold;
+}
+
+.IconNav {
+    /* width: 200px; */
+    height: 100px;
+    /* border-radius: 50%; */
+    margin-right: 10px;
+}

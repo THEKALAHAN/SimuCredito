@@ -1,0 +1,73 @@
+/* Contenedor general de la tabla */
+.table-container {
+    margin: 30px auto;
+    max-width: 900px;
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    font-family: "Poppins", Arial, sans-serif;
+}
+
+/* Título */
+.table-container h2 {
+    text-align: center;
+    color: #2e6f52; /* Verde suave */
+    margin-bottom: 20px;
+}
+
+/* Tabla */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 15px;
+}
+
+/* Encabezados */
+thead tr {
+    background: #dff3e6; /* Verde pastel */
+    color: #2e6f52;
+}
+
+thead th {
+    padding: 12px;
+    font-weight: 600;
+    border-bottom: 2px solid #b7e4c7;
+    text-align: left;
+}
+
+/* Celdas */
+tbody td {
+    padding: 12px;
+    border-bottom: 1px solid #e6e6e6;
+    color: #333;
+}
+
+/* Filas alternadas */
+tbody tr:nth-child(even) {
+    background: #f8fffb;
+}
+
+/* Hover */
+tbody tr:hover {
+    background: #e4f7ee;
+    transition: 0.25s;
+}
+
+/* Formato de números (opcional) */
+tbody td:nth-child(3),
+tbody td:nth-child(4),
+tbody td:nth-child(5),
+tbody td:nth-child(6),
+tbody td:nth-child(7) {
+    text-align: right;
+}
+
+/* Redondeo de esquinas superiores */
+thead tr:first-child th:first-child {
+    border-top-left-radius: 10px;
+}
+
+thead tr:first-child th:last-child {
+    border-top-right-radius: 10px;
+}
