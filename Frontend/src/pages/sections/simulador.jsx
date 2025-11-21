@@ -35,7 +35,7 @@ export function Simulador() {
     vehicular: { interesMensual: 1.5, plazo: [12, 72] },
     hipotecario: { interesMensual: 0.9, plazo: [60, 360] },
     educativo: { interesMensual: 1.2, plazo: [6, 84] },
-    iversion: { interesMensual: 2.3, plazo: [12, 72] },
+    inversion: { interesMensual: 2.3, plazo: [12, 72] },
   };
 
   const handleChangeTipoCredito = (e) => {
