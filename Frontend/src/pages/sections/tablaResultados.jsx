@@ -1,30 +1,50 @@
 import React from 'react';
 import "./../../styles/tabla.css";
 
-export function TablaResultados() {
+export function TablaResultados({ datos = [] }) {
+    console.log('props.datos ->', datos);
+
+    const currency = new Intl.NumberFormat('es-CO', {
+        style: 'currency',
+        currency: 'COP',
+        minimumFractionDigits: 2,
+    });
+    
     return (
         <div className="table-container">
             <h2>Tabla de Resultados</h2>
             <table>
                 <thead>
-                    <th>No. Cuota</th>
-                    <th>Fecha</th>
-                    <th>Intereses</th>
-                    <th>Abono Capital</th>
-                    <th>Seguro</th>
-                    <th>Total Cuota</th>
-                    <th>Saldo</th>
+                    <tr>
+                        <th>No. Cuota</th>
+                        <th>Fecha</th>
+                        <th>Intereses</th>
+                        <th>Abono Capital</th>
+                        <th>Seguro</th>
+                        <th>Total Cuota</th>
+                        <th>Saldo</th>
+                    </tr>
                 </thead>
                 <tbody>
-                    <tr>
-                        <td>1</td>
-                        <td>01/01/2024</td>
-                        <td>$100,000</td>
-                        <td>$200,000</td>
-                        <td>$50,000</td>
-                        <td>$350,000</td>
-                        <td>$9,800,000</td>
-                    </tr>
+                    {Array.isArray(datos) && datos.length > 0 ? (
+                        datos.map((fila, index) => (
+                        <tr key={index}>
+                            <td>{fila.noCuota}</td>
+                            <td>{fila.fecha}</td>
+                            <td>{currency.format(Number(fila.intereses) || 0)}</td>
+                            <td>{currency.format(Number(fila.abonoCapital) || 0)}</td>
+                            <td>{currency.format(Number(fila.seguro) || 0)}</td>
+                            <td>{currency.format(Number(fila.totalCuota) || 0)}</td>
+                            <td>{currency.format(Number(fila.saldo) || 0)}</td>
+                        </tr>
+                        ))
+                    ) : (
+                        <tr>
+                        <td colSpan="7" style={{ textAlign: "center" }}>
+                            No hay datos aún
+                        </td>
+                        </tr>
+                    )}
                 </tbody>
             </table>
         </div>

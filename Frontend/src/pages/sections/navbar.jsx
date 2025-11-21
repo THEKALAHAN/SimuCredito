@@ -9,10 +9,10 @@ export function Navbar() {
             <ul>
                 <li><Link to="/"><img src={Icon} alt="" className="IconNav"/> </Link></li>
             </ul>
-            <ul>
+            {/* <ul>
                 <li><Link className="navButton" to="/about">Nosotros</Link></li>
                 <li><Link className="navButton" to="/contact">Contáctanos</Link></li>
-            </ul>
+            </ul> */}
         </nav>
     );
 }

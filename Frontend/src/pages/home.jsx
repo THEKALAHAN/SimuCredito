@@ -7,9 +7,11 @@ import { Simulador } from "./sections/simulador";
 export function Home() {
     return (
         <div>
-            <Navbar />
+            <div className="nav">
+                <Navbar />
+            </div>
             <div className="home-container">
-            <Simulador />
+                <Simulador />
             </div>
         </div>
     );

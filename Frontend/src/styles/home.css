@@ -10,10 +10,19 @@ body {
 
 .home-container {
     margin-top: 30px;
-    height: 90vh;
+    height: auto;
     width: 100%;
     display: flex;
     flex-direction: column;
     align-items: center;
+    justify-content: center;
+}
+
+.nav {
+    position: fixed;
+    top: 10px;
+    width: 100%;
+    z-index: 1000;
+    display: flex;
     justify-content: center;
 }
